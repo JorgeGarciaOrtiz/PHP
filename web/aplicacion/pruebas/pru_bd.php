@@ -114,14 +114,12 @@ function cabecera() {}
 function cuerpo(array $f)
 {
 ?>
-    <br><br>
-
     <!-- Formulario para filtrar por nombre -->
-    Criterios de filtrado<br>
+    <h3>Criterios de filtrado</h3>
     <form method="post">
-        nombre: <input type="text" name="nombre"><br>
+        <p>Nombre: <input type="text" name="nombre"></p>
         <input type="submit" value="filtrar" name="f">
-    </form>
+    </form><br>
 
     <!-- Tabla con las personas -->
     <table>
